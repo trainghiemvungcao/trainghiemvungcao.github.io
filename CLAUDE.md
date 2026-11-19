@@ -24,7 +24,7 @@ Opening the HTML files directly via `file://` mostly works, but the YouTube musi
 
 **Scripts** (all are IIFEs that no-op when their target elements are absent, so they are safe to load on every page):
 - `assets/js/main.js` — loaded on every page. Mobile nav, footer year, `.reveal` scroll animations, `[data-count]` counters, campaign progress bar (`.progress > span[data-percent]`), donation amount picker, and the contact form.
-- `assets/js/music.js` — loaded on every page. Background music via a hidden YouTube IFrame player (`VIDEO_ID`); play/pause preference and playback position persist across pages in `localStorage` key `tnvc-music`. Starts on the visitor's first click/keypress because browsers block autoplay.
+- `assets/js/music.js` — loaded on every page. Background music. If the self-hosted file `assets/audio/nhac-nen.mp3` (`AUDIO_SRC`) exists it plays via `<audio>`; otherwise it falls back to a hidden YouTube IFrame player (`VIDEO_ID`) on desktop only, and hides the speaker button on touch devices (iPhone / in-app browsers force YouTube video fullscreen, showing the MV). Play/pause preference and playback position persist across pages in `localStorage` key `tnvc-music`. Starts on the visitor's first click/tap/keypress because browsers block autoplay.
 - `assets/js/trips.js` — `trips.html` only. Album lightbox (`<dialog id="lightbox">`) and the missing-image fallback.
 
 **Cross-page data flow:**
