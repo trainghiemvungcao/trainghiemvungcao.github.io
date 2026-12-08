@@ -82,6 +82,29 @@
     }
   }
 
+  // ----- Hộp chi tiết chiến dịch (dialog) -----
+  document.querySelectorAll("[data-open-dialog]").forEach(function (opener) {
+    var dialog = document.getElementById(opener.dataset.openDialog);
+    if (!dialog) return;
+    opener.addEventListener("click", function () {
+      if (typeof dialog.showModal === "function") dialog.showModal();
+      else dialog.setAttribute("open", "");
+    });
+  });
+  document.querySelectorAll("dialog.campaign-dialog").forEach(function (dialog) {
+    function close() {
+      if (typeof dialog.close === "function") dialog.close();
+      else dialog.removeAttribute("open");
+    }
+    dialog.querySelectorAll("[data-close-dialog]").forEach(function (btn) {
+      btn.addEventListener("click", close);
+    });
+    // Bấm ra vùng tối bên ngoài để đóng
+    dialog.addEventListener("click", function (e) {
+      if (e.target === dialog) close();
+    });
+  });
+
   // ----- Chọn mức ủng hộ -----
   var amountBtns = document.querySelectorAll(".amount");
   var note = document.getElementById("donate-note");

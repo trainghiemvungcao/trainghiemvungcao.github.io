@@ -33,6 +33,7 @@
     <section class="hero">
       <div class="hero-sun" aria-hidden="true"></div>
       <div class="container">
+        <button class="hero-live" type="button" data-open-dialog="campaign-detail"><span class="live-dot" aria-hidden="true"></span>Đang gây quỹ: <strong>Đông ấm vùng cao 2027</strong> <span aria-hidden="true">→</span></button>
         <span class="eyebrow" style="color:#ffc48a">Thiện nguyện vùng cao</span>
         <h1>Mang <em>hơi ấm</em> đến những bản làng xa</h1>
         <p>Mỗi mùa đông, hàng trăm em nhỏ vùng cao phải đến lớp trong cái lạnh dưới 5°C với manh áo mỏng. Cùng chúng tôi gửi đi áo ấm, bữa ăn nóng và con chữ đến nơi các em cần nhất.</p>
@@ -46,6 +47,102 @@
         <path fill="#1d5a43" opacity=".8" d="M0 190 120 120l130 70 170-90 150 100 190-80 150 80 160-70 170 90 200-60v200H0z"/>
         <path fill="#fbf6ec" d="M0 230c180-30 320-50 520-30s380 40 560 20 260-30 360-10v50H0z"/>
       </svg>
+    </section>
+
+    <!-- CAMPAIGN -->
+    <section class="campaign-section" id="chien-dich" aria-label="Chiến dịch đang diễn ra">
+      <div class="container">
+        <div class="campaign">
+          <button class="campaign-visual" type="button" data-open-dialog="campaign-detail" aria-label="Xem chi tiết chiến dịch">
+            <img src="image/trip-4/XuanAm169.png" alt="Banner chiến dịch Đông ấm vùng cao – Xuân tình nguyện 2026">
+          </button>
+          <div class="campaign-body">
+            <button class="tag tag--link" type="button" data-open-dialog="campaign-detail"><span class="live-dot" aria-hidden="true"></span>Chiến dịch đang diễn ra <span aria-hidden="true">→</span></button>
+            <h2>Đông ấm vùng cao – Mù Cang Chải 2027</h2>
+            <p>Mục tiêu chương trình: Trao tặng hơn 800 bộ áo ấm cùng các suất quà ý nghĩa đến học sinh mầm non và tiểu học tại 4 điểm trường vùng cao trong tháng 01/2027, góp phần sẻ chia khó khăn, mang hơi ấm và tiếp thêm động lực để các em vững bước đến trường.</p>
+            <button class="link-btn" type="button" data-open-dialog="campaign-detail">Xem chi tiết kế hoạch &amp; dự toán kinh phí <span aria-hidden="true">→</span></button>
+            <div class="amounts" role="group" aria-label="Chọn mức ủng hộ">
+              <button class="amount" type="button" aria-pressed="false" data-amount="50000" data-impact="50.000đ góp một phần quà nhỏ ấm áp cho các em vùng cao.">50.000đ</button>
+              <button class="amount" type="button" aria-pressed="false" data-amount="100000" data-impact="100.000đ giúp một em nhỏ có đôi tất và găng tay ấm.">100.000đ</button>
+              <button class="amount" type="button" aria-pressed="false" data-amount="200000" data-impact="200.000đ góp vào những bữa ăn nóng và quà tặng cho các em.">200.000đ</button>
+              <button class="amount" type="button" aria-pressed="false" data-amount="500000" data-impact="500.000đ nuôi một tuần bữa ăn nóng cho cả nhóm 10 em.">500.000đ</button>
+            </div>
+            <a class="btn btn--primary" id="donate-btn" href="contact.html#ung-ho">Ủng hộ ngay</a>
+            <p class="donate-note" id="donate-note" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chi tiết chiến dịch: mở khi bấm vào banner, nhãn hoặc nút "Xem chi tiết" -->
+      <dialog class="campaign-dialog" id="campaign-detail" aria-labelledby="campaign-detail-title">
+        <button class="campaign-dialog-close" type="button" data-close-dialog aria-label="Đóng">&times;</button>
+        <div class="campaign-dialog-scroll">
+          <header class="cd-hero">
+            <span class="cd-tag">Chiến dịch đang diễn ra</span>
+            <h2 id="campaign-detail-title">Đông ấm vùng cao <span>2027</span></h2>
+            <p class="cd-ribbon">Xuân Tình Nguyện</p>
+            <ul class="cd-info">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>Thời gian: <strong>10/01/2027 – 11/01/2027</strong></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Địa điểm: <strong>Lao Chải, Lào Cai</strong></li>
+            </ul>
+            <svg class="cd-hills" viewBox="0 0 880 70" preserveAspectRatio="none" aria-hidden="true">
+              <path fill="#b9e07c" d="M0 40c90-28 170-30 260-12s170 26 270 4 220-30 350-6v44H0z"/>
+              <path fill="#8cc84b" d="M0 56c120-20 240-22 360-8s230 16 330 2 140-10 190-4v24H0z"/>
+            </svg>
+          </header>
+
+          <div class="cd-body">
+          <p>Trao tặng áo ấm cùng các suất quà ý nghĩa đến học sinh mầm non và tiểu học tại 4 điểm trường vùng cao Mù Cang Chải trong tháng 01/2027, góp phần sẻ chia khó khăn, mang hơi ấm và tiếp thêm động lực để các em vững bước đến trường.</p>
+
+          <h3>Dự toán kinh phí</h3>
+          <div class="table-wrap">
+            <table class="budget">
+              <thead>
+                <tr>
+                  <th scope="col">STT</th>
+                  <th scope="col">Nội dung</th>
+                  <th scope="col">Đơn vị</th>
+                  <th scope="col" class="num">Số lượng</th>
+                  <th scope="col" class="num">Đơn giá (đ)</th>
+                  <th scope="col" class="num">Thành tiền (đ)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="budget-group"><th colspan="6" scope="colgroup">Chi phí chung</th></tr>
+                <tr><td>1</td><td>Truyền thông (backdrop, standee)</td><td>Chiếc</td><td class="num">3</td><td class="num">700.000</td><td class="num">2.100.000</td></tr>
+                <tr class="budget-subtotal"><td colspan="5">Tổng</td><td class="num">2.100.000</td></tr>
+              </tbody>
+              <tbody>
+                <tr class="budget-group"><th colspan="6" scope="colgroup">Chi phí quà tặng 800 học sinh tiểu học và mầm non</th></tr>
+                <tr><td>1</td><td>Túi giút</td><td>Chiếc</td><td class="num">800</td><td class="num">20.000</td><td class="num">16.000.000</td></tr>
+                <tr><td>2</td><td>Tất</td><td>Đôi</td><td class="num">800</td><td class="num">4.000</td><td class="num">3.200.000</td></tr>
+                <tr><td>3</td><td>Bim bim</td><td>Gói</td><td class="num">800</td><td class="num">3.000</td><td class="num">2.400.000</td></tr>
+                <tr><td>4</td><td>Áo ấm tiểu học</td><td>Chiếc</td><td class="num">639</td><td class="num">55.000</td><td class="num">35.145.000</td></tr>
+                <tr><td>5</td><td>Áo ấm mầm non</td><td>Chiếc</td><td class="num">192</td><td class="num">47.000</td><td class="num">9.024.000</td></tr>
+                <tr><td>6</td><td>Găng tay</td><td>Đôi</td><td class="num">800</td><td class="num">12.000</td><td class="num">9.860.000</td></tr>
+                <tr><td>7</td><td>Sữa</td><td>Gói</td><td class="num">800</td><td class="num">4.000</td><td class="num">3.200.000</td></tr>
+                <tr><td>8</td><td>Nấu ăn cho các bé</td><td>Suất</td><td class="num">584</td><td class="num">42.800</td><td class="num">25.000.000</td></tr>
+                <tr class="budget-subtotal"><td colspan="5">Tổng</td><td class="num">103.829.000</td></tr>
+              </tbody>
+              <tbody>
+                <tr class="budget-group"><th colspan="6" scope="colgroup">Chi phí văn nghệ</th></tr>
+                <tr><td>1</td><td>Âm thanh, ánh sáng</td><td></td><td class="num"></td><td class="num"></td><td class="num">1.500.000</td></tr>
+                <tr><td>2</td><td>Thuê đồ văn nghệ</td><td>Tiết mục</td><td class="num">5</td><td class="num">500.000</td><td class="num">2.500.000</td></tr>
+                <tr class="budget-subtotal"><td colspan="5">Tổng</td><td class="num">4.000.000</td></tr>
+              </tbody>
+              <tfoot>
+                <tr class="budget-total"><td colspan="5">Tổng cộng</td><td class="num">107.829.000</td></tr>
+              </tfoot>
+            </table>
+          </div>
+
+          <div class="campaign-dialog-actions">
+            <a class="btn btn--primary" href="#chien-dich" data-close-dialog>Ủng hộ chiến dịch</a>
+            <button class="btn btn--outline" type="button" data-close-dialog>Đóng</button>
+          </div>
+          </div>
+        </div>
+      </dialog>
     </section>
 
     <!-- STATS -->
@@ -89,38 +186,6 @@
             <h3>Xây điểm trường</h3>
             <p>Sửa mái, dựng phòng học kiên cố và công trình vệ sinh sạch sẽ cho bản làng.</p>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- CAMPAIGN -->
-    <section class="section section--white" id="chien-dich">
-      <div class="container">
-        <div class="campaign reveal">
-          <div class="campaign-visual">
-            <img src="image/trip-4/XuanAm169.png" alt="Banner chiến dịch Đông ấm vùng cao – Xuân tình nguyện 2026" loading="lazy">
-          </div>
-          <div class="campaign-body">
-            <span class="tag">Chiến dịch đang diễn ra</span>
-            <h2>Đông ấm vùng cao – Mù Cang Chải 2027</h2>
-            <p>Mục tiêu chương trình: Trao tặng 1.000 bộ áo ấm cùng các suất quà ý nghĩa đến học sinh mầm non và tiểu học tại 4 điểm trường vùng cao trong tháng 01/2027, góp phần sẻ chia khó khăn, mang hơi ấm và tiếp thêm động lực để các em vững bước đến trường.</p>
-            <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="68" aria-label="Tiến độ gây quỹ">
-              <span data-percent="10"></span>
-            </div>
-            <div class="progress-meta">
-              <span>Đã gây được <strong>1.200.000đ</strong></span>
-              <span>Mục tiêu <strong>150.000.000đ</strong></span>
-            </div>
-
-            <div class="amounts" role="group" aria-label="Chọn mức ủng hộ">
-              <button class="amount" type="button" aria-pressed="false" data-amount="50000" data-impact="50.000đ góp một phần quà nhỏ ấm áp cho các em vùng cao.">50.000đ</button>
-              <button class="amount" type="button" aria-pressed="false" data-amount="100000" data-impact="100.000đ giúp một em nhỏ có đôi tất và găng tay ấm.">100.000đ</button>
-              <button class="amount" type="button" aria-pressed="false" data-amount="200000" data-impact="200.000đ góp vào những bữa ăn nóng và quà tặng cho các em.">200.000đ</button>
-              <button class="amount" type="button" aria-pressed="false" data-amount="500000" data-impact="500.000đ nuôi một tuần bữa ăn nóng cho cả nhóm 10 em.">500.000đ</button>
-            </div>
-            <a class="btn btn--primary" id="donate-btn" href="contact.html#ung-ho">Ủng hộ ngay</a>
-            <p class="donate-note" id="donate-note" aria-live="polite"></p>
-          </div>
         </div>
       </div>
     </section>
